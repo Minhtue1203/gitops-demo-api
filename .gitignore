@@ -1,0 +1,20 @@
+# Dependencies installed locally
+node_modules/
+
+# Local environment variables and secrets
+.env
+.env.*
+
+# npm logs
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
